@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Apply Online</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+        }
+        .container{
+            width:400px;
+            margin:50px auto;
+            background:white;
+            padding:20px;
+            border-radius:10px;
+            box-shadow:0 0 10px rgba(0,0,0,0.2);
+        }
+        h2{
+            text-align:center;
+            color:#003366;
+        }
+        input, select{
+            width:100%;
+            padding:10px;
+            margin:8px 0;
+        }
+        button{
+            width:100%;
+            padding:10px;
+            background:#003366;
+            color:white;
+            border:none;
+            cursor:pointer;
+        }
+        button:hover{
+            background:#0055aa;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Apply Online</h2>
+
+    <form>
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="tel" placeholder="Mobile Number" required>
+
+        <select required>
+            <option value="">Select Course</option>
+            <option>COPA</option>
+            <option>Electrician</option>
+            <option>Fitter</option>
+            <option>Welder</option>
+        </select>
+
+        <input type="file">
+
+        <button type="submit">Submit Application</button>
+    </form>
+</div>
+
+</body>
+</html>
